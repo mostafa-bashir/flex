@@ -3,7 +3,7 @@ const cors = require('cors');
 const reviewsRouter = require('./routes/reviews');
 
 const app = express();
-const PORT = process.env.PORT || 8008;
+const PORT = process.env.PORT || 8001;
 
 // Middleware
 app.use(cors());
